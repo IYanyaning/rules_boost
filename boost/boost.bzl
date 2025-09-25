@@ -115,7 +115,7 @@ def boost_deps():
         patch_cmds_win = ["Remove-Item -Force doc/pdf/BUILD"],
         patches = ["@com_github_nelhage_rules_boost//:zlib.patch"],
         patch_args = ["-p1"],
-        url = "https://github.com/boostorg/boost/releases/download/boost-1.84.0/boost-1.84.0.tar.gz",
-        sha256 = "4d27e9efed0f6f152dc28db6430b9d3dfb40c0345da7342eaa5a987dde57bd95",
-        strip_prefix = "boost-1.84.0",
+        url = "https://archives.boost.io/release/1.86.0/source/boost_1_86_0.tar.bz2",
+        sha256 = "1bed88e40401b2cb7a1f76d4bab499e352fa4d0c5f31c0dbae64e24d34d7513b",
+        strip_prefix = "boost_1_86_0",
     )
